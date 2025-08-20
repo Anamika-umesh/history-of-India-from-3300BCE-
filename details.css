@@ -1,0 +1,117 @@
+.navbar-brand {
+  font-family: "Sarina", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+ .card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive layout */
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.card-content{
+    min-height: 140px;
+}
+
+.card-box {
+  background-color: #f9e5c5;
+  border: 2px solid #d19f63;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  /* width: 300px; */
+  /* min-height: 300px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease-in-out;
+  overflow: hidden; /* keep it narrow enough to fit 3 per row */
+  
+  /* max-width: 260px; */
+  
+}
+.card-ancient{
+    /* width: 18rem; */
+  background-color: #edc584; /* Light beige or any color you want */
+  border: 2px solid #d88117; /* Match your theme */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  height: 100%;
+}
+.card-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+}
+.card-age{
+    background-color: rgb(243, 35, 35);
+    border-radius: 8px;
+    border-color: black;
+    border-width: 20px;
+    padding: 5px;
+    font-family: "DynaPuff", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+
+
+} 
+.card-title{
+  font-family: "DynaPuff", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.card-body{
+    margin-top: auto;
+}
+ /* .card-img-top{
+    max-height: 150px;
+    object-fit: cover;
+    width: 50%;
+    border: 10px;
+}  */
+  .more-text{
+    display: none;
+  }
+  .card-medival{
+    /* width: 18rem; */
+  background-color: #efbb68; /* Light beige or any color you want */
+  border: 2px solid #d88117; /* Match your theme */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  height: 100%;
+}
+.read-more-btn{background-color: bisque;
+}
+   .card-colonial{
+    /* width: 18rem; */
+  background-color: #f49821; /* Light beige or any color you want */
+  border: 2px solid #d88117; /* Match your theme */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  height: 100%;
+}
+.card-img-top{
+    max-height: 150px;
+    object-fit: cover;
+    width: 100%;
+}
+ .card-modern{
+    /* width: 18rem; */
+  background-color: #ec6c1c; /* Light beige or any color you want */
+  border: 2px solid #d88117; /* Match your theme */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  height: 100%;
+ }
